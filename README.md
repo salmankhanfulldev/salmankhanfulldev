@@ -1,34 +1,33 @@
 👋 Hi, I am Salman Khan
 
-Forward-thinking Software Engineer with a Strong Background in Computer Science from Khushal Khan Khattak University. Fluent in Full Stack MERN (MongoDB, Express.js, React, Node.js), Next, Nest, HTML, CSS, JavaScript, TypeScript, JQuery, Tailwind CSS, Bootstrap, Context-APIs, Redux-Toolkit, React-Native. Adept at using JavaScript, Java and other programming languages to produce clean code. Dedicated to improving skills through hands-on learning and development work. Proficient in mobile and desktop development.
+Frontend & MERN Stack Developer with a Bachelor of Computer Science from Khushal Khan Khattak University. Experienced in building responsive web and mobile applications using React.js, Next.js, TypeScript, Node.js, Express.js, MongoDB, React Native, and Tailwind CSS, along with REST API integration, JWT authentication, real-time features (Socket.IO), and headless CMS/BaaS tools (Strapi, Supabase). Focused on writing clean, maintainable code and continuously upskilling in AI-assisted development workflows.
 
-🚀 SKILLS-PROFESSION
+🚀 SKILLS & EXPERTISE
 
-💻 HTML5, CSS3, JavaScript (ES6+)
-⚛️ React.js – Components, Hooks, Routing, State Management
-🟢 Node.js & Express.js – REST APIs, Backend Development
-🗄 MongoDB – Database Design & CRUD Operations
-🎨 Responsive Design – Flexbox, Grid, Media Queries
-🌐 Version Control – Git & GitHub
+💻 Frontend & Mobile – React.js, Next.js, TypeScript, JavaScript (ES6+), React Native, HTML5, CSS3, Tailwind CSS
+🟢 Backend & Databases – Node.js, Express.js, MongoDB, RESTful APIs, JWT Authentication, Strapi CMS, Supabase
+🔄 State & Real-Time – Redux Toolkit (RTK Query), Context API, Pinia, Axios, Socket.IO
+🎨 UI & Responsiveness – Figma-to-Code, Responsive Layouts, Reusable UI Components
 
-🛠 TOOLS-TECHNOLOGIES
+🛠 TOOLS & WORKFLOWS
 
 Visual Studio Code
-Chrome DevTools
 Git & GitHub
-Figma (UI/UX reference)
-Postman (API Testing)
-Terminal & npm
+Postman & MongoDB Compass
+Docker Desktop & Chrome DevTools
+Cursor AI, Claude AI & Google Gemini
 
-🌍 ABOUT-ME
+🌍 ABOUT ME
 
-🎯 Focused on writing clean, scalable, and maintainable code
-⚡ Experienced in full-stack (MERN) application development
-📈 Continuously learning and improving backend & system design skills
-🤝 Open to collaboration and new opportunities
+🎯 Focused on clean, scalable, and user-centric code
+⚡ Experienced across frontend, MERN stack, and real-time / e-commerce projects (ShopNest, LivePoll, Saya, WorldAtlas)
+📈 Continuously improving backend architecture, APIs, and system design skills
+🤝 Open to Frontend, MERN Stack, and remote/on-site opportunities
 
-📫 CONTACT-ME
+📫 CONTACT ME
 
-LinkedIn: https://www.linkedin.com/in/salman-khan-2a1849268/
+LinkedIn: https://www.linkedin.com/in/sk0552396/
+GitHub: https://github.com/salmankhanfulldev
+Portfolio: https://salmankhaanportfolio.netlify.app/
 Email: salmankhan737400@gmail.com
-Contact: +92 311 8298343
+Phone: +92 311 8298343
