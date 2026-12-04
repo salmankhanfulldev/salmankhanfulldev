@@ -5,8 +5,11 @@ Frontend & MERN Stack Developer with a Bachelor of Computer Science from Khushal
 🚀 SKILLS & EXPERTISE
 
 💻 Frontend & Mobile – React.js, Next.js, TypeScript, JavaScript (ES6+), React Native, HTML5, CSS3, Tailwind CSS
+
 🟢 Backend & Databases – Node.js, Express.js, MongoDB, RESTful APIs, JWT Authentication, Strapi CMS, Supabase
+
 🔄 State & Real-Time – Redux Toolkit (RTK Query), Context API, Pinia, Axios, Socket.IO
+
 🎨 UI & Responsiveness – Figma-to-Code, Responsive Layouts, Reusable UI Components
 
 🛠 TOOLS & WORKFLOWS
