@@ -15,22 +15,33 @@ Frontend & MERN Stack Developer with a Bachelor of Computer Science from Khushal
 🛠 TOOLS & WORKFLOWS
 
 Visual Studio Code
+
 Git & GitHub
+
 Postman & MongoDB Compass
+
 Docker Desktop & Chrome DevTools
+
 Cursor AI, Claude AI & Google Gemini
 
 🌍 ABOUT ME
 
 🎯 Focused on clean, scalable, and user-centric code
+
 ⚡ Experienced across frontend, MERN stack, and real-time / e-commerce projects (ShopNest, LivePoll, Saya, WorldAtlas)
+
 📈 Continuously improving backend architecture, APIs, and system design skills
+
 🤝 Open to Frontend, MERN Stack, and remote/on-site opportunities
 
 📫 CONTACT ME
 
 LinkedIn: https://www.linkedin.com/in/sk0552396/
+
 GitHub: https://github.com/salmankhanfulldev
+
 Portfolio: https://salmankhaanportfolio.netlify.app/
+
 Email: salmankhan737400@gmail.com
+
 Phone: +92 311 8298343
